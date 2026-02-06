@@ -1,14 +1,14 @@
-# libvorbis libvorbis-1.3.7 (Major v1)
+# libvorbis 1.3.7 (Major v1)
 
 VFX Platform 2025 compatible build package for libvorbis.
 
 ## Package Information
 
 - **Package Name**: libvorbis
-- **Version**: libvorbis-1.3.7
+- **Version**: 1.3.7
 - **Major Version**: 1
 - **Repository**: vfxplatform-2025/libvorbis-1
-- **Description**: VFX Platform 2025 build package
+- **Description**: Vorbis audio codec for FFmpeg/Qt
 
 ## Build Instructions
 
@@ -20,7 +20,7 @@ rez-build -i
 
 ```
 libvorbis/
-├── libvorbis-1.3.7/
+├── 1.3.7/
 │   ├── package.py      # Rez package configuration
 │   ├── rezbuild.py     # Build script
 │   ├── get_source.sh   # Source download script (if applicable)
@@ -29,7 +29,7 @@ libvorbis/
 
 ## Installation
 
-When built with `install` target, installs to: `/core/Linux/APPZ/packages/libvorbis/libvorbis-1.3.7`
+When built with `install` target, installs to: `/core/Linux/APPZ/packages/libvorbis/1.3.7`
 
 ## Version Strategy
 
